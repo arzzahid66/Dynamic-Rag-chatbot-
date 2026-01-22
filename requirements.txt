@@ -1,3 +1,6 @@
 streamlit==1.31.0
 requests==2.31.0
 langchain-google-genai>=4.0.0
+langchain-pinecone
+langchain-text-splitters
+python-dotenv
